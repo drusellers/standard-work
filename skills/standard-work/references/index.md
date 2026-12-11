@@ -71,10 +71,8 @@ When a new doc does not clearly fit one of these prefixes, prefer extending an e
 
 ### UI, marketing, and SEO
 
-- Shared UI/tokens/component rules: `references/design-system.md`
-- UI design principles for layout and composition: `references/design.principles.md`
+- Design-site routing for UI, tokens, components, and layout: `references/design-system.md`
 - HTML components and form autocomplete (admin vs. customer-facing): `references/ui.htmlComponents.md`
-- Marketing direction and typography: `references/marketing.md`
 - SEO metadata and canonical conventions: `references/marketing.seo.md`
 
 ### Change notes and archive process
@@ -99,8 +97,6 @@ When a new doc does not clearly fit one of these prefixes, prefer extending an e
 - Updating UI, tokens, or page presentation:
   - `references/ui.htmlComponents.md`
   - `references/design-system.md`
-  - `references/design.principles.md`
-  - `references/marketing.md`
   - `references/marketing.seo.md`
 - Deploying or changing Cloudflare setup:
   - `references/platform.environments.md`

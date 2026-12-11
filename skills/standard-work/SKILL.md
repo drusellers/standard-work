@@ -36,7 +36,7 @@ Do **not** read every reference file up front. Load only what is relevant to the
 - AI and streaming: `references/runtime.ai.md`, `references/runtime.streaming.md`
 - Cloudflare environments/DNS: `references/platform.environments.md`, `references/platform.dns.md`
 - TanStack Start/Query: `references/packages.tanstackStart.md`, `references/packages.tanstackQuery.md`
-- UI and design system: `references/design-system.md`, `references/design.principles.md`
+- UI and design-site guidance: `references/design-system.md`
 
 ## Large References
 
