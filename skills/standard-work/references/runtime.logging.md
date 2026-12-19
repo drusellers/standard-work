@@ -2,19 +2,24 @@
 
 ## Direction
 
-- We use `pino` for structured application logging.
-- Request logging is implemented as TanStack Start global request middleware.
-- This gives us one place to evolve logging behavior as requirements grow.
+- We use `Serilog` for .NET applications
+- We use `pino` for node based applications
+- Our goal is to get structured logging rather than plain strings
 
-## Current Middleware
 
-- App middleware: `apps/app/src/server/requestLoggingMiddleware.ts`
-- Marketing middleware: `apps/marketing/src/server/requestLoggingMiddleware.ts`
-- Global registration:
-  - `apps/app/src/start.ts`
-  - `apps/marketing/src/start.ts`
+## Common Requests
 
-## Current Request Log Shape
+- Request logging
+    - node: implemented as TanStack Start global request middleware
+    - .NET: Serilog has an extension / package for this
+
+## Language Notes
+
+### .NET
+
+### Node
+
+**Current Request Log Shape**
 
 Each request log currently includes these keys:
 
